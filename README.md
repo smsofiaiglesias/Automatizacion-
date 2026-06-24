@@ -1,68 +1,67 @@
-# SiteCraft AI — Starter Website Template
+# SiteCraft AI — Plantilla de Sitio Web Inicial
 
-A modern, responsive multi-page starter website template built for small-to-medium businesses. Designed to be customized quickly for any client — restaurants, retail shops, service providers, professional practices, and more.
+Una plantilla moderna, responsiva y multipágina para pequeñas y medianas empresas. Diseñada para personalizarse rápidamente para cualquier cliente — restaurantes, tiendas, servicios profesionales, peluquerías, y más.
 
-## Features
+## Características
 
-- **Homepage** with hero section, about, services overview, contact preview, and CTA
-- **Services page** with pricing tiers, feature breakdown, and process overview
-- **Contact page** with form, contact info, FAQs, and budget selector
-- **Mobile-responsive** design (works on phones, tablets, desktops)
-- **Tailwind CSS** via CDN (no build step needed — just open the HTML files)
-- **AI-generated sample images** to demonstrate visual quality
-- **Clean, modern design** using Inter font and a blue brand color scheme
-- **Smooth scroll** navigation and fade-in animations
-- **Working contact forms** (demo mode — logs to console)
+- **Página de inicio** con sección hero, sobre nosotros, servicios, contacto y CTA
+- **Página de servicios** con planes de precios, cuadrícula de características y resumen del proceso
+- **Página de contacto** con formulario, información de contacto, preguntas frecuentes y selector de presupuesto
+- **Diseño responsive** (funciona en celulares, tablets y computadoras)
+- **Tailwind CSS** vía CDN (sin necesidad de compilar — solo abrir los archivos HTML)
+- **Imágenes generadas con IA** para demostrar la calidad visual
+- **Diseño moderno y limpio** usando la fuente Inter y colores azules
+- **Navegación con scroll suave** y animaciones de aparición
+- **Formularios de contacto funcionales** (modo demo — registra en consola)
 
-## Files
+## Archivos
 
 ```
 starter-template/
-├── index.html              # Homepage
+├── index.html              # Página de inicio
 ├── pages/
-│   ├── services.html       # Services & pricing page
-│   └── contact.html        # Contact page with form
+│   ├── servicios.html      # Servicios y precios
+│   └── contacto.html       # Contacto con formulario
 ├── images/
-│   ├── hero-banner.jpg     # Hero section background
-│   ├── about-us.jpg        # About section image
-│   ├── service-icon-1.jpg  # Web Design icon
-│   ├── service-icon-2.jpg  # Consulting icon
-│   └── service-icon-3.jpg  # Marketing icon
-└── README.md               # This file
+│   ├── hero-banner.png     # Fondo de la sección hero
+│   ├── about-us.png        # Imagen "Sobre nosotros"
+│   ├── service-icon-1.png  # Icono de Diseño Web
+│   ├── service-icon-2.png  # Icono de Consultoría
+│   └── service-icon-3.png  # Icono de Marketing
+└── README.md               # Este archivo
 ```
 
-## How to Customize for a Client
+## Cómo Personalizar para un Cliente
 
-### 1. Replace placeholder text
-Search for these strings across all HTML files and replace with the client's info:
+### 1. Reemplazar textos
+Buscá estas cadenas en todos los archivos HTML y reemplazalas con la información del cliente:
 
-| Placeholder | Where to replace |
+| Texto | Dónde reemplazar |
 |---|---|
-| `Your Business` / `Your Business Name` | Business name |
-| `SiteCraft` | Your agency/brand name (or keep as "SiteCraft") |
-| `hello@yourbusiness.com` | Client email |
-| `(555) 123-4567` | Client phone |
-| `123 Main Street, Your City` | Client address |
-| `Your City, ST 12345` | Full address |
-| Service descriptions | Tailor to what the client actually offers |
-| Pricing (`$499`, `$999`, `$1,999`) | Set your actual pricing |
+| `Tu Negocio` / `Nombre del Negocio` | Nombre del negocio |
+| `SiteCraft` | Nombre de tu agencia/marca |
+| `info@sitencraft.com.ar` | Email del cliente |
+| `+54 342 555-1234` | Teléfono del cliente |
+| `Santa Fe, Argentina` | Dirección del cliente |
+| Descripciones de servicios | Personalizar según lo que ofrece el cliente |
+| Precios (`$499`, `$999`, `$1,999`) | Establecer precios reales |
 
-### 2. Replace images
-Generate new images using SiteCraft's image generation tools. Replace files in `/images/`:
+### 2. Reemplazar imágenes
+Generá nuevas imágenes usando las herramientas de generación de imágenes de SiteCraft. Reemplazá los archivos en `/images/`:
 
-- **`hero-banner.jpg`** — A professional photo related to the client's industry
-- **`about-us.jpg`** — The client's storefront, team, or workspace
-- **`service-icon-*.jpg`** — Custom icons or imagery for each service
+- **`hero-banner.png`** — Una foto profesional relacionada con la industria del cliente
+- **`about-us.png`** — El local, equipo o espacio de trabajo del cliente
+- **`service-icon-*.png`** — Iconos o imágenes personalizados para cada servicio
 
-To generate a hero image for a restaurant client:
+Para generar una imagen hero para un cliente gastronómico:
 ```
-generate_image prompt="Cozy restaurant interior with warm lighting, wooden tables, and happy customers dining" filename="/home/team/shared/starter-template/images/hero-banner.jpg" quality="medium" size="1536x1024"
+generate_image prompt="Interior acogedor de restaurante con luces cálidas, mesas de madera y comensales felices" filename="/home/team/shared/starter-template/images/hero-banner.png" quality="medium" size="1536x1024"
 ```
 
-### 3. Customize brand colors
-The template uses a blue brand palette (`brand-50` through `brand-800`). To change it:
+### 3. Personalizar colores
+La plantilla usa una paleta de color azul (`brand-50` a `brand-800`). Para cambiarla:
 
-Open each HTML file and find the `tailwind.config` block. Change the `brand` colors. For example, for a green color scheme:
+Abrí cada archivo HTML y buscá el bloque `tailwind.config`. Cambiá los colores `brand`. Por ejemplo, para un esquema verde:
 ```js
 colors: {
   brand: {
@@ -77,51 +76,51 @@ colors: {
 }
 ```
 
-### 4. Adjust navigation
-To add or remove pages, edit the nav section (both desktop and mobile menus) in every HTML file.
+### 4. Ajustar la navegación
+Para agregar o quitar páginas, editá la sección de navegación (menú de escritorio y móvil) en cada archivo HTML.
 
-### 5. Connect the contact form
-The contact form currently logs submissions to the browser console. To make it functional:
-- Option A: Use a form backend service (like Formspree, Web3Forms, etc.)
-- Option B: Set up a simple server endpoint at `/api/contact`
-- Option C: Use the `mailto:` action (less recommended)
+### 5. Conectar el formulario de contacto
+El formulario actualmente registra los envíos en la consola del navegador. Para hacerlo funcional:
+- Opción A: Usar un servicio de backend de formularios (Formspree, Web3Forms, etc.)
+- Opción B: Configurar un endpoint de servidor en `/api/contact`
+- Opción C: Usar la acción `mailto:` (menos recomendado)
 
-Example using Formspree:
+Ejemplo con Formspree:
 ```html
 <form id="contact-form" action="https://formspree.io/f/yourFormId" method="POST">
 ```
 
-### 6. Enable e-commerce / blog
-For the Premium tier, you can extend the template with:
-- A `pages/blog.html` for blog posts
-- A `pages/shop.html` for e-commerce (integrate with Shopify, Stripe, etc.)
+### 6. Habilitar e-commerce / blog
+Para el nivel Premium, podés extender la plantilla con:
+- Un archivo `pages/blog.html` para entradas de blog
+- Un archivo `pages/tienda.html` para e-commerce (integrar con Shopify, Stripe, etc.)
 
-## Serving the Site Locally
+## Servir el Sitio Localmente
 
-Any static file server works. Example using Python:
+Cualquier servidor de archivos estático funciona. Ejemplo con Python:
 
 ```bash
 cd /home/team/shared/starter-template
 python3 -m http.server 3000
 ```
 
-Or using Node:
+O con Node:
 ```bash
 npx serve /home/team/shared/starter-template -l 3000
 ```
 
-## Deployment
+## Despliegue
 
-The site is pure HTML/CSS/JS — deploy anywhere:
-- **Netlify** — drag-and-drop the folder
-- **Vercel** — just point to the repo
-- **GitHub Pages** — push to a `docs/` folder or `gh-pages` branch
-- **Any web server** — upload via FTP/SFTP
+El sitio es HTML/CSS/JS puro — desplegá en cualquier lado:
+- **Netlify** — arrastrá y soltá la carpeta
+- **Vercel** — apuntá al repositorio
+- **GitHub Pages** — subí a una carpeta `docs/` o rama `gh-pages`
+- **Cualquier servidor web** — subí por FTP/SFTP
 
-## Browser Support
+## Compatibilidad de Navegadores
 
-Works in all modern browsers (Chrome, Firefox, Safari, Edge). The Tailwind CDN requires JavaScript. For clients who want no-JS fallback, the template should be built with a Tailwind CLI build step (contact lead if needed).
+Funciona en todos los navegadores modernos (Chrome, Firefox, Safari, Edge). Tailwind CDN requiere JavaScript. Para clientes que necesiten soporte sin JavaScript, la plantilla debería compilarse con Tailwind CLI (consultar al lead si es necesario).
 
 ---
 
-*Built by SiteCraft AI Web Developer for the team's starter template library.*
+*Construido por SiteCraft AI Web Developer para la biblioteca de plantillas del equipo.*
